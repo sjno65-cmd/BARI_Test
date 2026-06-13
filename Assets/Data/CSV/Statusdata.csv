@@ -1,0 +1,4 @@
+id,displayName,type,duration,tickInterval,value,valueType,stackable,maxStack,description
+stun,기절,CrowdControl,0.5,0,0,None,FALSE,1,행동 불가
+guisal,귀살,Buff,4,0,0,None,FALSE,1,4초 동안 귀살 상태
+poison,맹독,DamageOverTime,10,1,1,None,FALSE,1,
